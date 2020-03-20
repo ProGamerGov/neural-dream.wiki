@@ -8,6 +8,12 @@
 
 * All of the pre-trained GoogleNet, Inception, and VGG models [listed by Torchvision](https://pytorch.org/docs/stable/torchvision/models.html).
 
+* The MIT Places205 and Places365 models from Caffe, converted to PyTorch [here](https://github.com/ProGamerGov/pytorch-places).
+
+* The GoogleNet SOS, GoogleNet cars, BVLC GoogleNet, and ResNet Open NSFW models converted from Caffe to PyTorch [here](https://github.com/ProGamerGov/pytorch-old-caffemodels).
+
+* The Inception5h model from Tensorflow, converted to PyTorch [here](https://github.com/ProGamerGov/pytorch-old-tensorflow-models).
+
 
 
 ---
