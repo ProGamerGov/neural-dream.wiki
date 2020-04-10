@@ -14,7 +14,7 @@ In total, neural-dream supports 23 different models. All of the supported models
 
 * The GoogleNet SOS, GoogleNet cars, BVLC GoogleNet, and ResNet Open NSFW models converted from Caffe to PyTorch [here](https://github.com/ProGamerGov/pytorch-old-caffemodels).
 
-* The Inception5h model from Tensorflow, converted to PyTorch [here](https://github.com/ProGamerGov/pytorch-old-tensorflow-models).
+* The Inception5h (inception v1) model from Tensorflow, converted to PyTorch [here](https://github.com/ProGamerGov/pytorch-old-tensorflow-models).
 
 
 
