@@ -22,14 +22,13 @@ In total, neural-dream supports 26 different models. All of the supported models
 
 ---
 
-
-* neural-dream will automatically select the right preprocessing/deprocessing, input range, and input mean values for all the models listed below.
-
 The items listed under "Download Option Name" can be used to download specific models with neural-dream's included `download_models.py` script. To download the GoogleNet MIT Places365 model for example, you would use: 
 
 ```
 python models/download_models.py -models caffe-googlenet-places365
 ```
+
+* neural-dream will automatically select the right preprocessing/deprocessing, input range, and input mean values for all the models listed below.
 
 ---
 
