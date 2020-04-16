@@ -22,6 +22,9 @@ In total, neural-dream supports 26 different models. All of the supported models
 
 ---
 
+
+* neural-dream will automatically select the right preprocessing/deprocessing, input range, and input mean values for all the models listed below:
+
 ### **Visual Geometry Group (VGG) Models:**
 
 | Name | Filename | Download Option Name |
