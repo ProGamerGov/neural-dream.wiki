@@ -7,7 +7,7 @@
 * Source: [TensorFlow 2.x DeepDream tutorial](https://www.tensorflow.org/tutorials/generative/deepdream)
 
 
-First download the image used in the tutorial via `wget` (Linux) or manually on Windows:
+First download the image used in the tutorial via `wget` (Linux) or [manually on Windows](https://www.tensorflow.org/tutorials/generative/deepdream_files/output_Y5BPgc8NNbG0_0.png):
 
 ```
 wget https://www.tensorflow.org/tutorials/generative/deepdream_files/output_Y5BPgc8NNbG0_0.png
