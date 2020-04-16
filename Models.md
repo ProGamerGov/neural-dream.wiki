@@ -20,8 +20,9 @@ In total, neural-dream supports 26 different models. All of the supported models
 
 ## Full List Of All Supported Models
 
+---
 
-### Visual Geometry Group (VGG) Models:
+### **Visual Geometry Group (VGG) Models:**
 
 | Name | Filename | Download Option Name |
 |---|---|---|
@@ -54,7 +55,7 @@ In total, neural-dream supports 26 different models. All of the supported models
 | PyTorch GoogleNet | `googlenet-1378be20.pth` | `pytorch-googlenet` |
 
 
-**Inception Models:**
+### **Inception Models:**
 
 | Name | Filename | Download Option Name |
 |---|---|---|
@@ -63,14 +64,14 @@ In total, neural-dream supports 26 different models. All of the supported models
 | Keras Inception V3 | `inceptionv3_keras.pth` | `keras-inceptionv3` |
 
 
-**ResNet Models:**
+### **ResNet Models:**
 
 | Name | Filename | Download Option Name |
 |---|---|---|
 | ResNet Yahoo Open NSFW | `ResNet_50_1by2_nsfw.pth` | `caffe-resnet-opennsfw` |
 
 
-**Other Models:**
+### **Other Models:**
 
 | Name | Filename | Download Option Name |
 |---|---|---|
