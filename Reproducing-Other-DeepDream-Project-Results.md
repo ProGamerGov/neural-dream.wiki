@@ -31,4 +31,6 @@ To use tiling:
 python neural_dream.py -backend cudnn -dream_layers mixed4,mixed5 -content_image output_Y5BPgc8NNbG0_0.png -tile_size 256 -print_tile 1
 ```
 
+The `-jitter` parameter controls random image shifts, and the `-disable_roll` flag will disable the random full image shifts used when tiling (only random shifts on tiles will be used if `-disable_roll` is enabled when tiling). 
+
 ---
