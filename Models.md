@@ -21,7 +21,7 @@ In total, neural-dream supports 26 different models. All of the supported models
 ## Full List Of All Supported Models
 
 
-###Visual Geometry Group (VGG) Models:
+### Visual Geometry Group (VGG) Models:
 
 | Name | Filename | Download Option Name |
 |---|---|---|
@@ -42,7 +42,7 @@ In total, neural-dream supports 26 different models. All of the supported models
 | PyTorch VGG-19 | `vgg19-dcbb9e9d.pth` | `pytorch-vgg19` |
 
 
-**GoogleNet Models:**
+### **GoogleNet Models:**
 
 | Name | Filename | Download Option Name |
 |---|---|---|
