@@ -1,6 +1,10 @@
 ---
 
-Reproducing Results From the [TensorFlow 2.x DeepDream tutorial](https://www.tensorflow.org/tutorials/generative/deepdream):
+# TensorFlow 2.x DeepDream Tutorial
+
+---
+
+* Source: [TensorFlow 2.x DeepDream tutorial](https://www.tensorflow.org/tutorials/generative/deepdream)
 
 
 First download the image used in the tutorial via `wget` (Linux) or manually on Windows:
