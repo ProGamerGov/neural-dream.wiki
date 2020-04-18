@@ -13,7 +13,7 @@ First download the image used in the tutorial via `wget` (Linux) or [manually on
 wget https://www.tensorflow.org/tutorials/generative/deepdream_files/output_Y5BPgc8NNbG0_0.png
 ```
 
-Download the Keras Inception V3 model using the `download_models.py` script or manually:
+Download the Keras Inception V3 model either manually or by using the `download_models.py` script:
 
 ```
 python models/download_models.py -models keras-inceptionv3
@@ -40,7 +40,7 @@ The `-jitter` parameter controls random image shifts, and the `-disable_roll` fl
 
 * Source: [TensorFlow 1.x DeepDream Tutorial](https://github.com/tensorflow/examples/blob/master/community/en/r1/deepdream.ipynb)
 
-Download the Inception5h model using the `download_models.py` script or manually:
+Download the Inception5h model either manually or by using the `download_models.py` script:
 
 ```
 python models/download_models.py -models tensorflow-inception5h
@@ -65,7 +65,7 @@ python neural_dream.py -content_image input.png -dream_layers mixed3b_1x1_pre_re
 * Source: [Protobuf-Dreamer](https://github.com/ProGamerGov/Protobuf-Dreamer)
 
 
-Download the Inception5h model using the `download_models.py` script or manually:
+Download the Inception5h model either manually or by using the `download_models.py` script:
 
 ```
 python models/download_models.py -models tensorflow-inception5h
@@ -83,7 +83,7 @@ python neural_dream.py -content_image input.png -dream_layers mixed4d_3x3_bottle
 
 * Source: [deepdreamer](https://github.com/kesara/deepdreamer)
 
-Download the Places 205 GoogleNet model using the `download_models.py` script or manually:
+Download the Places 205 GoogleNet model either manually or by using the `download_models.py` script:
 
 ```
 python models/download_models.py -models caffe-googlenet-places205
