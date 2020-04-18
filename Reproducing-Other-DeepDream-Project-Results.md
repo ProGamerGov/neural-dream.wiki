@@ -98,7 +98,15 @@ python neural_dream.py -backend cudnn -dream_layers -model_file models/googlenet
 To adjust the contrast of the output image: 
 
 ```
-python neural_dream.py -backend cudnn -dream_layers -model_file models/googlenet_places205.pth -zoom 98 -adjust_contrast 99.98
+python neural_dream.py -backend cudnn -dream_layers -model_file models/googlenet_places205.pth -adjust_contrast 99.98
+```
+
+To create an output GIF:
+
+```
+mkdir outputs # Or manually create folder named "outputs" on Windows
+
+python neural_dream.py -backend cudnn -dream_layers -model_file models/googlenet_places205.pth -output_images outputs/out.png -create_gif -frame_duration 100
 ```
 
 ---
