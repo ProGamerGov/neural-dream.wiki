@@ -79,7 +79,7 @@ python neural_dream.py -content_image input.png -dream_layers mixed4d_3x3_bottle
 
 ---
 
-kesara's deepdreamer
+# kesara's deepdreamer
 
 * Source: [deepdreamer](https://github.com/kesara/deepdreamer)
 
