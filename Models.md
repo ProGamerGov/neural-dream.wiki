@@ -25,7 +25,7 @@ In total, neural-dream supports 26 different models. All of the supported models
 The items listed under "Download Option Name" can be used to download specific models with neural-dream's included `download_models.py` script. To download the GoogleNet MIT Places365 model for example, you would use: 
 
 ```
-# Replace models/download_models.py with neural_dream.py if using pip version
+# Replace models/download_models.py with neural-dream if using pip version
 
 python models/download_models.py -models caffe-googlenet-places365
 ```
