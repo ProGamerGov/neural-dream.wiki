@@ -7,4 +7,4 @@ Welcome to the neural-dream wiki!
 
 ### Other Helpful Information
 
-* [The neural-style Wiki](https://github.com/jcjohnson/neural-style/wiki)
+* [The neural-style-pt Wiki](https://github.com/ProGamerGov/neural-style-pt/wiki)
