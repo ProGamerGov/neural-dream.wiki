@@ -4,7 +4,9 @@
 
 ---
 
-You can find a link to a Google Colab notebook setup with neural-dream here: https://gist.github.com/ProGamerGov/136c2f0114e8a8448374c8c2926eb989
+You can find a link to a Google Colab notebook setup with neural-dream here: 
+
+* https://gist.github.com/ProGamerGov/136c2f0114e8a8448374c8c2926eb989
 
 To use the IPython Notebook/Jupyter Notebook:
 
