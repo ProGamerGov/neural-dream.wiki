@@ -78,3 +78,27 @@ python neural_dream.py -content_image input.png -dream_layers mixed4d_3x3_bottle
 ```
 
 ---
+
+kesara's deepdreamer
+
+* Source: [deepdreamer](https://github.com/kesara/deepdreamer)
+
+Download the Places 205 GoogleNet model using the `download_models.py` script or manually:
+
+```
+python models/download_models.py -models caffe-googlenet-places205
+```
+
+Now you can run neural-dream with:
+
+```
+python neural_dream.py -backend cudnn -dream_layers -model_file models/googlenet_places205.pth -clamp -zoom 98
+```
+
+To adjust the contrast of the output image: 
+
+```
+python neural_dream.py -backend cudnn -dream_layers -model_file models/googlenet_places205.pth -zoom 98 -adjust_contrast 99.98
+```
+
+---
