@@ -34,3 +34,22 @@ python neural_dream.py -backend cudnn -dream_layers mixed4,mixed5 -content_image
 The `-jitter` parameter controls random image shifts, and the `-disable_roll` flag will disable the random full image shifts used when tiling (only random shifts on tiles will be used if `-disable_roll` is enabled when tiling). 
 
 ---
+
+# Protobuf-Dreamer
+
+* Source: [Protobuf-Dreamer](https://github.com/ProGamerGov/Protobuf-Dreamer)
+
+
+Download the Inception5h model using the `download_models.py` script or manually:
+
+```
+python models/download_models.py -models tensorflow-inception5h
+```
+
+To replicate the advanced command set:
+
+```
+python neural_dream.py -content_image input.png -dream_layers mixed4d_3x3_bottleneck_pre_relu_conv -channels 139 -octave_iter 10 --tile_size 512 -image_size 1024 -model_file models/inception5h.pth
+```
+
+---
