@@ -12,7 +12,7 @@ To use the IPython Notebook/Jupyter Notebook:
 
 1. Click on the "Open in Collab" button at the top.
 
-2. Then follow the instructions in the setup cell's comments (basically enable GPU hardware), before running it.
+2. Then follow run the setup cell, before running neural-dream.
 
 3. You can now use your own parameters, or mess around with the example parameters. Just make sure that you only run the cell with your parameters.
 
