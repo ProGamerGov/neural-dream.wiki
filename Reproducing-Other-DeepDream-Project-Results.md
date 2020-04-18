@@ -92,13 +92,13 @@ python models/download_models.py -models caffe-googlenet-places205
 Now you can run neural-dream with:
 
 ```
-python neural_dream.py -backend cudnn -dream_layers -model_file models/googlenet_places205.pth -clamp -zoom 98
+python neural_dream.py -backend cudnn -dream_layers inception_4c_output -model_file models/googlenet_places205.pth -clamp -zoom 98
 ```
 
 To adjust the contrast of the output image: 
 
 ```
-python neural_dream.py -backend cudnn -dream_layers -model_file models/googlenet_places205.pth -adjust_contrast 99.98
+python neural_dream.py -backend cudnn -dream_layers inception_4c_output -model_file models/googlenet_places205.pth -adjust_contrast 99.98
 ```
 
 To create an output GIF:
@@ -106,7 +106,7 @@ To create an output GIF:
 ```
 mkdir outputs # Or manually create folder named "outputs" on Windows
 
-python neural_dream.py -backend cudnn -dream_layers -model_file models/googlenet_places205.pth -output_images outputs/out.png -create_gif -frame_duration 100
+python neural_dream.py -backend cudnn -dream_layers inception_4c_output -model_file models/googlenet_places205.pth -output_images outputs/out.png -create_gif -frame_duration 100
 ```
 
 ---
