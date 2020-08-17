@@ -12,3 +12,5 @@ Welcome to the neural-dream wiki!
 ### Other Helpful Information
 
 * [The neural-style-pt Wiki](https://github.com/ProGamerGov/neural-style-pt/wiki)
+
+* [The dream-creator Wiki](https://github.com/ProGamerGov/dream-creator/wiki)
