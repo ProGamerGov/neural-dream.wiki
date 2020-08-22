@@ -5,6 +5,10 @@ Welcome to the neural-dream wiki!
 * [All Supported Models](https://github.com/ProGamerGov/neural-dream/wiki/Models)
 
 
+### Google Colab
+
+* [Google Colab Notebook](https://github.com/ProGamerGov/neural-dream/wiki/Google-Colab)
+
 ### Replicate Results From Other DeepDream Projects
 
 * [Reproducing Other DeepDream Project Results](https://github.com/ProGamerGov/neural-dream/wiki/Reproducing-Other-DeepDream-Project-Results)
